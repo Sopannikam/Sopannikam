@@ -1,15 +1,33 @@
 # Sopan Ashok Nikam
 
-I work with Java and Spring Boot and practise data structures and algorithms in Java.
+Java backend developer focused on Spring Boot, REST APIs, and relational databases. I enjoy solving practical backend problems and practising data structures and algorithms in Java.
 
-## Projects
+## Featured project
 
-### [CogniStream AI](https://github.com/Sopannikam/CogniStream-AI)
+### [RouteWeave AI — Seat-Aware Intercity Journey Planner](https://github.com/Sopannikam/RouteWeave)
 
-A GitHub repository assistant with code indexing, semantic search, streamed chat responses, and source-file citations.
+RouteWeave finds feasible intercity journeys when a single seat is unavailable for the entire route. It combines available seats across journey segments and suggests a bus transfer when needed.
 
-Java · Spring Boot · Spring AI · PostgreSQL/pgvector · Next.js · TypeScript
+- Segment-based seat availability, seat reuse, and one-transfer journey planning
+- Transactional multi-leg reservations, concurrency control, and five-minute seat holds
+- Spring Security authentication with JWT and BCrypt
+- Natural-language journey search and retrieval-augmented generation (RAG) over sample operator policies using Spring AI and pgvector
 
-### [CrackYourPlacement](https://github.com/Sopannikam/CrackYourPlacement)
+**Stack:** Java 21 · Spring Boot · Spring Data JPA · PostgreSQL · Spring Security · Spring AI · pgvector · React · TypeScript · Docker · Maven · JUnit · GitHub Actions
 
-Java solutions and data structures and algorithms practice for the placement challenge.
+[Source code and architecture](https://github.com/Sopannikam/RouteWeave) · [Concept walkthrough video](https://github.com/Sopannikam/RouteWeave/blob/main/docs/RouteWeave-Portfolio-Clean.mp4)
+
+## Technical skills
+
+- **Backend:** Java, Spring Boot, Spring MVC, REST APIs, Spring Data JPA, Hibernate, Spring Security
+- **Databases:** PostgreSQL, MySQL, SQL
+- **Tools:** Maven, Git, Postman, Docker
+- **Testing:** JUnit, Mockito
+
+## Data structures and algorithms
+
+[CrackYourPlacement](https://github.com/Sopannikam/CrackYourPlacement) — Java problem-solving practice covering arrays, strings, collections, trees, graphs, and other DSA topics.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/sopan-nikam/)
