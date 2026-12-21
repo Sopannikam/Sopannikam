@@ -1,35 +1,44 @@
 # Sopan Ashok Nikam
 
-Java backend developer focused on Spring Boot, REST APIs, relational databases and practical software engineering. I enjoy solving backend problems and practising data structures and algorithms in Java.
+**Java Backend Developer · Spring Boot · PostgreSQL**
 
-## Featured project
+Former Systems Engineer at Tata Consultancy Services (TCS), with around 1.5 years of experience in banking application support, incident investigation and troubleshooting. I'm focused on Java backend development, particularly reliable APIs, transactional systems and database design.
 
-### [RouteWeave AI — Seat-Aware Intercity Journey Planner](https://github.com/Sopannikam/RouteWeave)
+Open to Java Developer, Java Backend Developer and Associate Software Engineer roles.
 
-RouteWeave finds feasible intercity journeys when a passenger cannot reserve a single seat for the entire trip. It combines seat availability across individual segments and suggests a bus transfer at an intermediate stop when needed.
+[LinkedIn](https://www.linkedin.com/in/sopan-nikam/) · [Flagship project](https://github.com/Sopannikam/RouteWeave)
 
-- Atomic multi-leg reservations using PostgreSQL row locking and segment-level constraints.
-- Scheduled five-minute holds, expiry, idempotent simulated payments and asynchronous in-app notifications.
-- Redis search caching, resilience around AI calls, JWT security, OpenAPI and request tracing.
-- Spring AI and pgvector for source-grounded travel policy answers, with streaming and keyword fallback.
+## Featured project — RouteWeave AI
 
-The [integration test](https://github.com/Sopannikam/RouteWeave/actions/runs/50504266201) verified one successful hold and 99 clean conflicts across 100 competing booking transactions on PostgreSQL.
+**Seat-aware intercity journey planning and booking**
 
-**Stack:** Java 21, Spring Boot, Spring Data JPA, PostgreSQL, Redis, Spring Security, Spring AI, pgvector, React, Docker, Maven, JUnit and GitHub Actions.
+When a passenger cannot get a seat for an entire journey, RouteWeave identifies available travel segments and suggests changing seats or buses instead of rejecting the journey.
 
-[Source code and architecture](https://github.com/Sopannikam/RouteWeave) · [Watch the engineering walkthrough](https://github.com/Sopannikam/RouteWeave/blob/main/docs/RouteWeave-Engineering-Overview.mp4)
+For example: **Sambhajinagar → Ahilyanagar → Pune** — take one bus to Ahilyanagar, then connect to another bus when the onward section is unavailable.
+
+| Backend capability | Implementation |
+| --- | --- |
+| Booking consistency | PostgreSQL transactions, pessimistic locking and segment-level inventory |
+| Reliability & security | Expiring seat holds, idempotent simulated payments, Redis caching and JWT authentication |
+| AI travel assistant | Spring AI, pgvector retrieval, source references, streamed answers and offline fallback |
+
+[![RouteWeave CI](https://github.com/Sopannikam/RouteWeave/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sopannikam/RouteWeave/actions/workflows/ci.yml)
+
+**Verified:** 10 Java tests, a React production build and a Docker Compose smoke test passed. A PostgreSQL test confirmed one successful hold and 99 clean conflicts from 100 competing booking attempts.
+
+[Source code](https://github.com/Sopannikam/RouteWeave) · [Engineering walkthrough](https://github.com/Sopannikam/RouteWeave/blob/main/docs/RouteWeave-Engineering-Overview.mp4) · [System design](https://github.com/Sopannikam/RouteWeave/blob/main/docs/design.md) · [Test results](https://github.com/Sopannikam/RouteWeave/actions/runs/50832032003)
 
 ## Technical skills
 
-- **Backend:** Java, Spring Boot, Spring MVC, REST APIs, Spring Data JPA, Hibernate, Spring Security
-- **Databases:** PostgreSQL, MySQL, SQL
-- **Tools:** Maven, Git, Postman, Docker
-- **Testing:** JUnit, Mockito
+| Area | Technologies |
+| --- | --- |
+| Languages | Java, SQL |
+| Backend | Spring Boot, Spring MVC, REST APIs, Spring Data JPA, Hibernate, Spring Security |
+| Data | PostgreSQL, MySQL, Redis |
+| Testing & tools | JUnit, Mockito, Maven, Git, Postman, Docker |
+| AI integration | Spring AI, RAG, pgvector |
 
-## Data structures and algorithms
+## Java problem solving
 
-[CrackYourPlacement](https://github.com/Sopannikam/CrackYourPlacement) — Java problem-solving practice covering arrays, strings, collections, trees, graphs and other DSA topics.
+[CrackYourPlacement](https://github.com/Sopannikam/CrackYourPlacement) — Java solutions covering arrays, strings, collections, linked lists, trees, graphs and other data structures and algorithms.
 
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/sopan-nikam/)
