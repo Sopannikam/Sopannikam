@@ -1,10 +1,10 @@
 # Sopan Ashok Nikam
 
-**Java Backend Developer · Spring Boot · PostgreSQL**
+**Java Backend Developer · Spring Boot · PostgreSQL · Applied AI**
 
-Former Systems Engineer at Tata Consultancy Services (TCS), with around 1.5 years of experience in banking application support, incident investigation and troubleshooting. I'm focused on Java backend development, particularly reliable APIs, transactional systems and database design.
+Former Systems Engineer at Tata Consultancy Services (TCS), with around 1.5 years of experience in banking application support, incident investigation and troubleshooting. I'm focused on Java backend development, particularly reliable APIs, transactional systems database design and AI applications grounded in verified data.
 
-Open to Java Developer, Java Backend Developer and Associate Software Engineer roles.
+Open to Java Developer, Java Backend Developer and Associate Software Engineer roles, including teams building AI applications.
 
 [LinkedIn](https://www.linkedin.com/in/sopan-nikam/) · [Flagship project](https://github.com/Sopannikam/RouteWeave)
 
@@ -19,14 +19,14 @@ For example: **Sambhajinagar → Ahilyanagar → Pune** — take one bus to Ahil
 | Backend capability | Implementation |
 | --- | --- |
 | Booking consistency | PostgreSQL transactions, pessimistic locking and segment-level inventory |
-| Reliability & security | Expiring seat holds, idempotent simulated payments, Redis caching and JWT authentication |
-| AI travel assistant | Spring AI, pgvector retrieval, source references, streamed answers and offline fallback |
+| Reliability & security | Retry-safe holds, a PostgreSQL transactional outbox for tickets and notifications, Redis caching and JWT authentication |
+| AI travel assistant | Recoverable PDF and text ingestion, Spring AI, pgvector retrieval, page citations, read-only booking tools and offline fallback |
 
 [![RouteWeave CI](https://github.com/Sopannikam/RouteWeave/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sopannikam/RouteWeave/actions/workflows/ci.yml)
 
-**Verified:** 10 Java tests, a React production build and a Docker Compose smoke test passed. A PostgreSQL test confirmed one successful hold and 99 clean conflicts from 100 competing booking attempts.
+**Verified:** 21 Java tests, a React production build and a Docker Compose smoke test passed. A PostgreSQL test confirmed one successful hold and 99 clean conflicts from 100 competing booking attempts.
 
-[Source code](https://github.com/Sopannikam/RouteWeave) · [Engineering walkthrough](https://github.com/Sopannikam/RouteWeave/blob/main/docs/RouteWeave-Engineering-Overview.mp4) · [System design](https://github.com/Sopannikam/RouteWeave/blob/main/docs/design.md) · [Test results](https://github.com/Sopannikam/RouteWeave/actions/runs/50832032003)
+[Source code](https://github.com/Sopannikam/RouteWeave) · [Engineering walkthrough](https://github.com/Sopannikam/RouteWeave/blob/main/docs/RouteWeave-Engineering-Overview.mp4) · [System design](https://github.com/Sopannikam/RouteWeave/blob/main/docs/design.md) · [Test results](https://github.com/Sopannikam/RouteWeave/actions/runs/51739514843)
 
 ## Technical skills
 
