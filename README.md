@@ -2,7 +2,11 @@
 
 **Java Backend Developer · Spring Boot · REST APIs · PostgreSQL**
 
-Former Systems Engineer at Tata Consultancy Services (TCS), with nearly 1.5 years of experience supporting and maintaining enterprise banking applications. I work with Java, Spring Boot, RESTful APIs, SQL, Hibernate/JPA, unit testing, debugging and CI/CD. My portfolio focuses on reliable backend services, database transactions and practical AI integration.
+I spent nearly 1.5 years at Tata Consultancy Services (TCS) as a Systems Engineer. I developed backend features for the Learning Management System in CHROMA HRMS using Java 17, Spring Boot, Spring MVC and PostgreSQL.
+
+- Built a bulk attendance upload workflow with row-level validation. Fixed skipped records in large uploads by tracking each batch and checking the saved records in PostgreSQL.
+- Developed REST APIs for in-app notifications and integrated Firebase Cloud Messaging for mobile alerts.
+- Refactored a training report query with a common table expression to remove repeated subqueries. Tested changes using Postman and SQL.
 
 Open to Java Developer, Java Backend Developer and Associate Software Engineer roles.
 
@@ -25,23 +29,23 @@ For example: **Sambhajinagar → Ahilyanagar → Pune** — take one bus to Ahil
 
 [![RouteWeave CI](https://github.com/Sopannikam/RouteWeave/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sopannikam/RouteWeave/actions/workflows/ci.yml)
 
-**Test evidence:** 21 automated Java tests, a React production build and a Docker Compose smoke test passed in the documented CI run. The PostgreSQL concurrency test recorded one successful hold and 99 conflicts from 100 competing attempts.
+**Test evidence:** 21 automated Java tests, a React production build and a Docker Compose smoke test passed in the documented CI run. The PostgreSQL integration test recorded one successful hold and 99 conflicts from 100 competing attempts.
 
 [Source code](https://github.com/Sopannikam/RouteWeave) · [Engineering walkthrough](https://github.com/Sopannikam/RouteWeave/blob/main/docs/RouteWeave-Engineering-Overview.mp4) · [System design](https://github.com/Sopannikam/RouteWeave/blob/main/docs/design.md) · [Test results](https://github.com/Sopannikam/RouteWeave/actions/runs/51739514843)
 
-RouteWeave uses simulated transport schedules and payments; it is a portfolio implementation, not a live ticketing service.
+This portfolio project uses simulated transport schedules and payments.
 
 ## Technical skills
 
 | Area | Technologies |
 | --- | --- |
-| Languages | Java, SQL, JavaScript |
-| Core Java | OOP, Collections, Generics, Exception Handling, Multithreading, DSA |
-| Backend | Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, RESTful APIs, JWT, Microservices |
+| Languages | Java 17/21, SQL, JavaScript |
+| Core Java | OOP, Collections, Generics, Exception Handling, Multithreading, Stream API, DSA |
+| Backend | Spring Boot, Spring MVC, Spring Security, Spring Data JPA, Hibernate, RESTful APIs, JWT, Microservices fundamentals |
 | Databases | PostgreSQL, MySQL, Redis, pgvector |
-| AI integration | Spring AI, Retrieval-Augmented Generation (RAG) |
-| Testing & API tools | Unit Testing, JUnit, Mockito, Postman, Swagger/OpenAPI |
-| DevOps & frontend | Git, Maven, Docker, Docker Compose, GitHub Actions, Azure, CI/CD, React, TypeScript |
+| AI & integration | Spring AI, Retrieval-Augmented Generation (RAG), Firebase Cloud Messaging |
+| Testing & API tools | Unit Testing, JUnit, Mockito, Postman, Swagger UI, OpenAPI |
+| DevOps & frontend | Git, Maven, Docker, GitHub Actions, Azure fundamentals, CI/CD, React, TypeScript |
 
 ## Java problem solving
 
