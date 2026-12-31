@@ -2,7 +2,7 @@
 
 **Java Backend Developer · Spring Boot · REST APIs · PostgreSQL**
 
-I spent nearly 1.5 years at Tata Consultancy Services (TCS) as a Systems Engineer. I developed backend features for the Learning Management System in CHROMA HRMS using Java 17, Spring Boot, Spring MVC and PostgreSQL.
+I spent nearly 1.5 years at Tata Consultancy Services (TCS) as an Assistant System Engineer. I developed backend features for the Learning Management System in CHROMA HRMS using Java 17, Spring Boot, Spring MVC and PostgreSQL.
 
 - Built a bulk attendance upload workflow with row-level validation. Fixed skipped records in large uploads by tracking each batch and checking the saved records in PostgreSQL.
 - Developed REST APIs for in-app notifications and integrated Firebase Cloud Messaging for mobile alerts.
